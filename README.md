@@ -1,6 +1,6 @@
 # GHL Master — The GoHighLevel MCP for Claude
 
-**Run GoHighLevel by prompt.** GHL Master connects Claude directly to GoHighLevel with **212 tools** across every module — and a programmatic **workflow builder** the public API can't touch.
+**Run GoHighLevel by prompt.** GHL Master connects Claude directly to GoHighLevel with **214 tools** across every module — and a programmatic **workflow builder** the public API can't touch.
 
 👉 **[Get GHL Master — $97 one-time](https://ghl-master.salesfactoryagency.com)**
 
@@ -24,7 +24,7 @@ Tell Claude what you want, and it builds it in GoHighLevel:
 | **Calendars, Invoices, Custom Objects, Webhooks** | Full read/write. |
 | **Multi-tenant** | Switch between client sub-accounts mid-chat. Deploy templates to new clients in minutes. |
 
-**212 tools. One-time $97. 3 machine activations. No subscription.**
+**214 tools. One-time $97. 3 machine activations. No subscription.**
 
 ## Install
 
